@@ -42,7 +42,7 @@ DESC = {
     "cookies.html": "Qué cookies usa la web de Rentalytica.",
 }
 # Datos del titular: rellenar antes de publicar. Mientras estén vacíos, salen marcados en amarillo.
-TITULAR = {"{{TITULAR}}": "Franco Panero", "{{NIF}}": "[NIF]",
+TITULAR = {"{{TITULAR}}": "Franco Panero", "{{NIF}}": "Y0000000Z",
            "{{DOMICILIO}}": "Calle Jerónimo de Roda 1, 30001 Murcia (España)", "{{EMAIL}}": "contacto.rentalytica@gmail.com"}
 
 
