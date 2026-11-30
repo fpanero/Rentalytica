@@ -1,0 +1,9 @@
+piso_id,propietario_id,nombre_interno,anuncio_airbnb,alias_anuncio,cuenta_airbnb,ciudad,barrio,licencia,habitaciones,fecha_alta
+M01,PB01,Golden Mile,Golden Mile beachfront apartment,,main,Marbella,Milla de Oro,VFT/MA/52000,2,2024-06-01
+M02,PB01,Puerto Banús,Puerto Banús penthouse with rooftop pool,,main,Marbella,Puerto Banús,VFT/MA/52211,3,2024-06-01
+M03,PB02,Casco Antiguo,Old Town Marbella charming flat,,main,Marbella,Casco Antiguo,VFT/MA/52422,1,2024-06-01
+M04,PB02,Nueva Andalucía 1,Nueva Andalucía golf view,,main,Marbella,Nueva Andalucía,VFT/MA/52633,2,2024-06-01
+M05,PB02,Nueva Andalucía 2,Family home near Aloha golf,,main,Marbella,Nueva Andalucía,VFT/MA/52844,3,2024-06-01
+M06,PB03,San Pedro 1,San Pedro boulevard studio,,main,Marbella,San Pedro Alcántara,VFT/MA/53055,1,2024-06-01
+M07,PB03,San Pedro 2,San Pedro 2-bed with terrace,,main,Marbella,San Pedro Alcántara,VFT/MA/53266,2,2024-06-01
+M08,PB03,Elviria,Elviria beach house,,main,Marbella,Elviria,VFT/MA/53477,3,2024-06-01

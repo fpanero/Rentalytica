@@ -1,0 +1,58 @@
+<section class="band page-hero" aria-labelledby="h-pr">
+  {{ROOF}}
+  <div class="wrap">
+    <span class="crumb">Precios</span>
+    <h1 id="h-pr">Un precio por gestor, no por piso.</h1>
+    <p class="lead">Incluye todos tus propietarios, los informes de cada mes y el panel. La instalación es un pago único para configurar tus pisos y comisiones.</p>
+  </div>
+</section>
+
+<section class="sec" aria-label="Planes" style="padding-top:64px">
+  <div class="wrap">
+    <div class="plans">
+      <div class="plan"><span class="size">Hasta 15 pisos</span><div class="price">90 €<span> /mes</span></div><span class="setup">Instalación: 400 €</span><span class="per">Desde 6 € por piso al mes</span>
+        <ul><li>{{CHECK}}Informe mensual por propietario</li><li>{{CHECK}}Panel de la cartera</li><li>{{CHECK}}Avisos de noches sueltas</li><li>{{CHECK}}Airbnb</li></ul></div>
+      <div class="plan feat"><span class="badge">El más habitual</span><span class="size">De 16 a 40 pisos</span><div class="price">150 €<span> /mes</span></div><span class="setup">Instalación: 600 €</span><span class="per">Desde 3,75 € por piso al mes</span>
+        <ul><li>{{CHECK_MINT}}Todo lo del plan anterior</li><li>{{CHECK_MINT}}Airbnb y Booking juntos</li><li>{{CHECK_MINT}}Gastos por piso y por propietario</li><li>{{CHECK_MINT}}Revisión mensual contigo</li></ul></div>
+      <div class="plan"><span class="size">Más de 40 pisos</span><div class="price">A medida</div><span class="setup">Lo vemos juntos</span><span class="per">Según volumen y canales</span>
+        <ul><li>{{CHECK}}Todo lo del plan anterior</li><li>{{CHECK}}Informes con tu marca completa</li><li>{{CHECK}}Conexión con tu programa de gestión</li><li>{{CHECK}}Atención prioritaria</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec video-sec" aria-labelledby="h-est" style="--poster:url(img/ciudad-poster.jpg);--fade-bottom:var(--bg)">
+  <video class="bg-video" autoplay muted loop playsinline preload="metadata" poster="img/ciudad-poster.jpg" aria-hidden="true"><source src="img/ciudad.mp4" type="video/mp4"></video>
+  <div class="wrap">
+    <div class="estimator">
+      <div style="display:grid;gap:16px">
+        <h2 id="h-est" style="font-size:clamp(28px,3.2vw,38px)">¿Cuánto te cuesta por piso?</h2>
+        <p class="lead">Mueve el número de pisos que gestionas.</p>
+        <div class="slider"><label for="e-n"><span>Pisos</span><span id="e-n-v">12</span></label><input type="range" id="e-n" min="3" max="40" step="1" value="12"></div>
+      </div>
+      <div style="display:grid;gap:6px">
+        <p style="color:var(--muted);font-size:15px" id="e-plan">Plan hasta 15 pisos · 90 € al mes</p>
+        <div class="big-num" id="e-per">7,50 €</div>
+        <p style="color:var(--muted)">por piso al mes. Menos de lo que cuesta una limpieza.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div class="head" style="margin:0"><h2 id="h-faq">Preguntas frecuentes</h2><p class="lead">¿Tienes otra? Escríbenos por Instagram o LinkedIn.</p></div>
+    <div>
+      <details><summary>¿Tengo que cambiar de programa o de canal?</summary><p>No. Trabajamos con las exportaciones que ya descargas de Airbnb y Booking. Si usas un programa de gestión como Smoobu, también nos sirven sus exportaciones.</p></details>
+      <details><summary>¿Hay permanencia?</summary><p>No. Pagas mes a mes y puedes dejarlo cuando quieras. La instalación se paga una sola vez.</p></details>
+      <details><summary>¿Qué datos necesitáis?</summary><p>El listado de pagos del mes, la lista de tus pisos con su propietario y tus condiciones: porcentaje de comisión, si se calcula sobre el total o solo el alojamiento, quién se queda la limpieza y si lleva IVA.</p></details>
+      <details><summary>¿Cómo sé que los números están bien?</summary><p>Antes de generar cada informe comprobamos que los pagos cuadran con las reservas y que las líneas suman exactamente el neto. Si algo no cuadra, el informe no sale y te avisamos.</p></details>
+      <details><summary>¿Puedo poner mi marca en los informes?</summary><p>Sí. El informe sale con el nombre o el logo de tu gestora. Rentalytica solo aparece en el pie.</p></details>
+      <details><summary>¿Y si no tengo los datos ordenados?</summary><p>Es lo normal. En la instalación revisamos contigo tus pisos, propietarios y condiciones, y lo dejamos configurado.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band cta" aria-labelledby="h-cta">
+  {{ROOF}}
+  <div class="wrap"><div><h2 id="h-cta">Los 5 gestores del piloto no pagan nada.</h2><p class="lead" style="margin-top:14px">Ni instalación ni los 2 primeros meses.</p><div class="seats">{{SEATS}}</div></div><a class="btn btn-primary" href="piloto.html">Pedir mi plaza</a></div>
+</section>

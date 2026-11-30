@@ -1,0 +1,7 @@
+propietario_id,nombre,email,comision_pct,base_comision,limpieza_para,iva_comision,notas
+PR01,María López Ruiz,maria.lopez@ejemplo.test,20,alojamiento,gestor,si,
+PR02,James Whitaker,j.whitaker@ejemplo.test,18,total,propietario,si,El propietario cobra la limpieza y paga a las limpiadoras (se le cargan como gasto)
+PR03,Carmen Ortega Vidal,carmen.ortega@ejemplo.test,20,alojamiento,gestor,si,
+PR04,Antonio Ríos Campos,antonio.rios@ejemplo.test,15,alojamiento,gestor,si,Pisos en su propia cuenta de Airbnb; el gestor es co-anfitrión
+PR05,Lucía Fernández Gil,lucia.fg@ejemplo.test,22,total,propietario,si,El propietario cobra la limpieza y paga a las limpiadoras (se le cargan como gasto)
+PR06,Inversiones Demo Mar SL,admin@demomar.test,17,alojamiento,gestor,si,Sociedad

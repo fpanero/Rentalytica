@@ -1,0 +1,56 @@
+version: 2
+
+models:
+  - name: stg_lineas
+    description: Reservas y ajustes con su piso y propietario.
+    columns:
+      - name: piso_id
+        description: Si falla, hay un anuncio en el CSV que no está en pisos.csv.
+        data_tests: [not_null]
+      - name: propietario_id
+        data_tests: [not_null]
+
+  - name: stg_pisos
+    columns:
+      - name: piso_id
+        data_tests: [unique, not_null]
+      - name: propietario_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_propietarios')
+                field: propietario_id
+
+  - name: stg_propietarios
+    columns:
+      - name: propietario_id
+        data_tests: [unique, not_null]
+      - name: base_comision
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['alojamiento', 'total']
+      - name: limpieza_para
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['gestor', 'propietario']
+
+  - name: liquidaciones_mensuales
+    description: >
+      Una fila por propietario y mes de pago. neto_a_pagar = neto de la plataforma − comisión del gestor
+      − IVA de la comisión − limpieza retenida por el gestor − gastos a cargo del propietario.
+    columns:
+      - name: propietario_id
+        data_tests: [not_null]
+      - name: mes
+        data_tests: [not_null]
+      - name: neto_a_pagar
+        data_tests: [not_null]
+
+  - name: metricas_piso_mes
+    description: Ocupación, ADR, RevPAR y noches huérfanas por piso y mes (por noche de estancia).
+    columns:
+      - name: piso_id
+        data_tests: [not_null]

@@ -1,0 +1,25 @@
+# Perfiles de conexión. No contiene contraseñas: todo sale de variables de entorno.
+rentalytica:
+  target: dev
+  outputs:
+    # Desarrollo: base de datos local en un archivo, gratis y sin cuentas.
+    dev:
+      type: duckdb
+      path: "{{ env_var('RENTALYTICA_DUCKDB', '../datos/rentalytica.duckdb') }}"
+      schema: main
+      threads: 4
+
+    # Producción: BigQuery en modo sandbox (proyecto SIN cuenta de facturación).
+    prod:
+      type: bigquery
+      method: service-account
+      keyfile: "{{ env_var('GCP_KEYFILE') }}"
+      project: "{{ env_var('GCP_PROJECT') }}"
+      dataset: rentalytica
+      location: EU
+      threads: 4
+      priority: interactive
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+      # Tope por consulta: si alguna necesitara leer más de 1 GB, BigQuery la rechaza sin ejecutarla.
+      maximum_bytes_billed: 1000000000

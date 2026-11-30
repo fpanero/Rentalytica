@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: crudo
+    description: Tablas que carga la ingesta (ejecutar.py) para el cliente indicado en var('cliente').
+    schema: "{{ var('cliente') }}_raw"
+    tables:
+      - name: raw_transacciones
+        description: Historial de transacciones de Airbnb, sin datos de huéspedes y sin duplicados.
+      - name: raw_propietarios
+      - name: raw_pisos
+      - name: raw_pisos_alias
+        description: Todos los títulos de anuncio con los que ha aparecido cada piso.
+      - name: raw_gastos
+      - name: raw_calendario
+        description: Un día por fila, de 2024 a 2030.

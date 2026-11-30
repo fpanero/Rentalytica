@@ -1,0 +1,16 @@
+piso_id,propietario_id,nombre_interno,anuncio_airbnb,alias_anuncio,cuenta_airbnb,ciudad,barrio,licencia,habitaciones,fecha_alta
+P01,PR01,Larios 1,Apartamento Calle Larios con balcón,,cuenta_principal,Málaga,Centro Histórico,VFT/MA/31000,2,2025-03-01
+P02,PR01,Larios 2,Estudio luminoso junto a Plaza de la Constitución,,cuenta_principal,Málaga,Centro Histórico,VFT/MA/31137,1,2025-03-01
+P03,PR01,Merced,Piso familiar Plaza de la Merced,,cuenta_principal,Málaga,Centro Histórico,VFT/MA/31274,3,2025-03-01
+P04,PR02,Malagueta mar,Malagueta a 2 min de la playa,,cuenta_principal,Málaga,La Malagueta,VFT/MA/31411,2,2025-03-01
+P05,PR02,Malagueta terraza,Terraza con vistas al puerto - Malagueta,,cuenta_principal,Málaga,La Malagueta,VFT/MA/31548,2,2025-03-01
+P06,PR03,Soho 1,Loft Soho arte urbano,,cuenta_principal,Málaga,Soho,VFT/MA/31685,1,2025-03-01
+P07,PR03,Soho ático,Ático Soho terraza y vistas,Ático Soho con terraza,cuenta_principal,Málaga,Soho,VFT/MA/31822,2,2025-03-01
+P08,PR03,Lagunillas,Casita Lagunillas con patio,,cuenta_principal,Málaga,Lagunillas,VFT/MA/31959,2,2025-03-01
+P09,PR05,Pedregalejo,Pedregalejo frente al mar,,cuenta_principal,Málaga,Pedregalejo,VFT/MA/32096,2,2025-03-01
+P10,PR05,El Palo,El Palo casa de pescadores,,cuenta_principal,Málaga,El Palo,VFT/MA/32233,3,2025-03-01
+P11,PR05,Teatinos,Apartamento tranquilo Teatinos,,cuenta_principal,Málaga,Teatinos,VFT/MA/32370,2,2025-03-01
+P12,PR04,Huelin 1,Huelin cerca de la playa de la Misericordia,,cuenta_propietario_PR04,Málaga,Huelin,VFT/MA/32507,2,2025-03-01
+P13,PR04,Huelin 2,Huelin estudio con piscina comunitaria,,cuenta_propietario_PR04,Málaga,Huelin,VFT/MA/32644,1,2025-03-01
+P14,PR06,Trinidad,Trinidad moderno con garaje,,cuenta_principal,Málaga,La Trinidad,VFT/MA/32781,2,2025-03-01
+P15,PR06,Perchel,Perchel recién reformado,,cuenta_principal,Málaga,El Perchel,VFT/MA/32918,2,2026-09-15

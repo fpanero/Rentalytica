@@ -1,0 +1,65 @@
+<section class="band page-hero bg-hero bg-right bg-calc" aria-labelledby="h-k">
+  <img class="bg-img" src="img/foto-calculadora.jpg" alt="" width="1600" height="893">
+  <div class="wrap">
+    <span class="crumb">Calculadora</span>
+    <h1 id="h-k">¿Cuánto le llega de verdad a tu propietario?</h1>
+    <p class="lead">Mete una reserva tuya y tus condiciones. Es el mismo cálculo que hace el informe, con redondeo de factura.</p>
+  </div>
+</section>
+
+<section class="sec" aria-label="Calculadora" style="padding-top:56px">
+  <div class="wrap calc-grid">
+    <form class="form" id="calc-form" onsubmit="return false">
+      <div class="two">
+        <div class="field"><label for="c-res">Alojamiento</label><div class="inp"><input id="c-res" type="number" inputmode="decimal" min="0" step="0.01" value="100"><span>€</span></div></div>
+        <div class="field"><label for="c-lim">Limpieza</label><div class="inp"><input id="c-lim" type="number" inputmode="decimal" min="0" step="0.01" value="0"><span>€</span></div></div>
+      </div>
+      <div class="field"><span class="lbl" id="l-fee">Tarifa de Airbnb</span>
+        <div class="seg" role="radiogroup" aria-labelledby="l-fee">
+          <input type="radio" name="fee" id="f-155" value="0.155" checked><label for="f-155">15,5 % solo anfitrión</label>
+          <input type="radio" name="fee" id="f-3" value="0.03"><label for="f-3">3 % tarifa dividida</label>
+        </div>
+        <small>Airbnb está pasando a casi todos los anfitriones a la tarifa única del 15,5 %.</small>
+      </div>
+      <div class="two">
+        <div class="field"><label for="c-com">Comisión de gestión</label><div class="inp"><input id="c-com" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="20"><span>%</span></div></div>
+        <div class="field"><span class="lbl" id="l-base">Se calcula sobre</span>
+          <div class="seg" role="radiogroup" aria-labelledby="l-base">
+            <input type="radio" name="base" id="b-tot" value="total" checked><label for="b-tot">Lo cobrado</label>
+            <input type="radio" name="base" id="b-alo" value="alo"><label for="b-alo">Alojamiento</label>
+          </div>
+        </div>
+      </div>
+      <label class="chk"><input type="checkbox" id="c-iva" checked>La comisión de gestión lleva IVA (21 %)</label>
+      <label class="chk"><input type="checkbox" id="c-ret" checked>La limpieza se la queda la gestora</label>
+      <div class="field"><label for="c-n">Reservas así al mes</label><div class="inp"><input id="c-n" type="number" inputmode="numeric" min="1" step="1" value="8"><span>reservas</span></div></div>
+    </form>
+
+    <div class="out-card" aria-live="polite">
+      <div class="fall" id="fall"></div>
+      <div class="result"><p>Al propietario le llegan</p><strong id="neto">64,05 €</strong></div>
+      <div class="year">
+        <div><span>Propietario al mes</span><b id="y-own">0 €</b></div>
+        <div><span>Tu comisión al mes</span><b id="y-me">0 €</b></div>
+        <div><span>Airbnb al mes</span><b id="y-ab">0 €</b></div>
+      </div>
+      <p class="note" id="pct-note"></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" aria-labelledby="h-why">
+  <div class="wrap">
+    <div class="head"><h2 id="h-why">Por qué el propietario se sorprende.</h2><p class="lead">Tres cosas que casi nunca se explican bien en una liquidación.</p></div>
+    <div class="explain">
+      <div><b>15,5 %</b><h3>La nueva tarifa de Airbnb</h3><p>Con la tarifa única, Airbnb descuenta toda su comisión al anfitrión en lugar de cobrar una parte al huésped.</p></div>
+      <div><b>21 %</b><h3>El IVA de la gestión</h3><p>Tu comisión lleva IVA y sale del bolsillo del propietario. En el informe aparece en una línea aparte.</p></div>
+      <div><b>±0,01 €</b><h3>Los redondeos</h3><p>Redondeamos como una factura, para que las líneas sumen exactamente lo que transfieres.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band cta" aria-labelledby="h-cta">
+  {{ROOF}}
+  <div class="wrap"><div><h2 id="h-cta">Este cálculo, hecho solo para todos tus propietarios.</h2><p class="lead" style="margin-top:14px">Cada mes, en PDF y sin Excel.</p></div><a class="btn btn-primary" href="piloto.html">Probar gratis</a></div>
+</section>

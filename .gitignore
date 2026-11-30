@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Web: carpetas generadas por web/build.py
+web/site/
+web/artifact/
+
+# Sistema: datos reales y resultados nunca se suben (ver sistema/.gitignore)
+sistema/datos/
+sistema/salidas/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

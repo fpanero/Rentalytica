@@ -1,0 +1,4 @@
+propietario_id,nombre,email,comision_pct,base_comision,limpieza_para,iva_comision,notas
+PB01,Henrik Sørensen,henrik@ejemplo.test,20,total,gestor,si,Escribe en inglés
+PB02,Rocío Domínguez,rocio.d@ejemplo.test,18,alojamiento,gestor,si,
+PB03,Puerto Demo Holdings SL,ops@puertodemo.test,16,alojamiento,gestor,si,

@@ -1,0 +1,94 @@
+<section class="band page-hero bg-hero" aria-labelledby="h-p">
+  <img class="bg-img" src="img/foto-llaves-informe.jpg" alt="" width="1600" height="893">
+  <div class="wrap">
+    <span class="crumb">Producto</span>
+    <h1 id="h-p">Toda tu cartera, clara para ti y para cada propietario.</h1>
+    <p class="lead">Un panel para decidir y un informe para explicar. Abajo tienes el panel de una gestora de ejemplo con 15 pisos en Málaga: cambia de mes y pulsa en cualquier piso.</p>
+  </div>
+</section>
+
+<section class="sec" id="panel" aria-labelledby="h-panel" style="padding-top:56px">
+  <div class="wrap">
+    <div class="app" id="app">
+      <div class="app-top">
+        <div><b>Costa Sol Gestión</b><br><span>15 pisos · datos de ejemplo</span></div>
+        <div class="tabs" role="group" aria-label="Mes">
+          <button type="button" data-m="2026-08">Agosto</button><button type="button" data-m="2026-09">Septiembre</button><button type="button" data-m="2026-10" aria-pressed="true">Octubre</button>
+        </div>
+      </div>
+      <div class="app-body">
+        <h2 id="h-panel" class="num" style="font-size:22px;letter-spacing:-.015em">Cartera · <span id="app-mes">octubre 2026</span></h2>
+        <div class="kpi-row">
+          <div class="k hl"><span>Ingresos por alojamiento</span><strong id="k-ing">0 €</strong><em id="k-ing-d"></em></div>
+          <div class="k"><span>Ocupación media</span><strong id="k-occ">0 %</strong><em id="k-occ-d"></em></div>
+          <div class="k"><span>Precio medio por noche</span><strong id="k-adr">0 €</strong><em id="k-adr-d"></em></div>
+          <div class="k"><span>Noches sueltas sin vender</span><strong id="k-orf">0</strong><em id="k-orf-d"></em></div>
+        </div>
+        <div class="app-grid">
+          <div class="panel"><h4>Ingresos por piso <small>Pulsa un piso para ver el detalle</small></h4><div class="hbars" id="hbars"></div></div>
+          <div class="panel detail" aria-live="polite">
+            <h4 id="d-name">Piso</h4>
+            <div class="ring-wrap">
+              <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="bgc" cx="60" cy="60" r="48"/><circle class="fg" id="d-ring" cx="60" cy="60" r="48" stroke-dasharray="0 302"/><text id="d-occ" x="60" y="68" text-anchor="middle">0 %</text></svg>
+              <div class="facts" style="flex:1">
+                <div><span>Noches vendidas</span><b id="d-n">0</b></div>
+                <div><span>Precio medio</span><b id="d-adr">0 €</b></div>
+                <div><span>Ingresos</span><b id="d-ing">0 €</b></div>
+              </div>
+            </div>
+            <div class="note-pill" id="d-note"></div>
+            <div class="trend"><h4 style="margin:4px 0 8px">Ingresos de la cartera <small>últimos 3 meses</small></h4><svg id="trend" viewBox="0 0 320 120" role="img" aria-label="Evolución de ingresos de la cartera"></svg></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="informe" aria-labelledby="h-inf">
+  <div class="wrap feature">
+    <div class="txt">
+      <h2 id="h-inf">Un informe en PDF para cada propietario.</h2>
+      <p>Con tu nombre o tu logo arriba. Lo que se ha cobrado, lo que se descuenta línea a línea y lo que se le transfiere. Antes de generarlo comprobamos que las líneas suman exactamente el neto.</p>
+      <ul class="ticks">
+        <li>{{CHECK}}Resumen: neto, ingresos, ocupación y precio medio</li>
+        <li>{{CHECK}}Liquidación con comisiones, limpiezas, IVA y gastos</li>
+        <li>{{CHECK}}Tabla de sus pisos y evolución mes a mes</li>
+        <li>{{CHECK}}Observaciones automáticas en lenguaje claro</li>
+      </ul>
+    </div>
+    <div class="zoom">
+      <img src="img/informe-carmen.jpg" alt="Informe mensual de ejemplo de una propietaria con un piso" width="1200" height="1697" loading="lazy">
+      <img src="img/informe-lucia.jpg" alt="Informe mensual de ejemplo de una propietaria con tres pisos" width="1200" height="1697" loading="lazy">
+      <div class="tag"><b>6 informes</b>en un minuto, uno por propietario</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="avisos" aria-labelledby="h-av">
+  <div class="wrap feature flip">
+    <div class="txt">
+      <h2 id="h-av">Avisos de las noches que se pierden.</h2>
+      <p>Una noche libre entre dos reservas casi nunca se vende. Las marcamos cada mes, junto con los pisos que rinden por debajo de lo normal, para que ajustes la estancia mínima o el precio a tiempo.</p>
+      <ul class="ticks">
+        <li>{{CHECK}}Huecos de 1 o 2 noches entre reservas</li>
+        <li>{{CHECK}}Pisos con ocupación por debajo del 50 %</li>
+        <li>{{CHECK}}Cambios fuertes respecto al mes anterior</li>
+      </ul>
+    </div>
+    <div class="cal-card" aria-label="Calendario de ejemplo con noches sueltas sin vender">
+      <div class="h"><b>Teatinos · noviembre 2026</b><span>ejemplo</span></div>
+      <div class="cal-grid" id="cal"></div>
+      <div class="legend"><span><i style="background:var(--ink)"></i>Reservada</span><span><i style="background:var(--red-soft);border:1.5px dashed var(--red)"></i>Noche suelta</span><span><i style="background:var(--bg);border:1px solid var(--line)"></i>Libre</span></div>
+      <div class="alert"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><span><b>3 noches sueltas este mes.</b> Abiertas a estancias de 1 noche, unos 240 € más al precio medio del piso.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band cta" aria-labelledby="h-cta">
+  {{ROOF}}
+  <div class="wrap">
+    <div><h2 id="h-cta">¿Quieres verlo con tus pisos?</h2><p class="lead" style="margin-top:14px">En el piloto montamos tu panel y tus informes con tus datos reales, gratis durante 2 meses.</p></div>
+    <a class="btn btn-primary" href="piloto.html">Pedir mi plaza</a>
+  </div>
+</section>

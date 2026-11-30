@@ -1,0 +1,4 @@
+propietario_id,propietario,mes,n_lineas_reserva,ingresos_brutos,tarifa_servicio_airbnb,importe_reservas,ajustes,neto_plataforma,limpieza_cobrada,base_comision,comision_gestor,iva_comision,limpieza_retenida_gestor,gastos_propietario,neto_a_pagar
+PB01,Henrik Sørensen,2026-09,14,14314.79,2218.78,12096.01,0.0,12096.01,1140.0,12096.01,2419.2,508.03,1140.0,420.0,7608.78
+PB02,Rocío Domínguez,2026-09,14,12080.83,1872.52,10208.31,0.0,10208.31,850.0,9358.31,1684.5,353.75,850.0,0.0,7320.06
+PB03,Puerto Demo Holdings SL,2026-09,20,15360.59,2380.88,12979.71,0.0,12979.71,1255.0,11724.71,1875.95,393.95,1255.0,0.0,9454.81

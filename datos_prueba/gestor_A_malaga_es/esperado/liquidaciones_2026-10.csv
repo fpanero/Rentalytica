@@ -1,0 +1,7 @@
+propietario_id,propietario,mes,n_lineas_reserva,ingresos_brutos,tarifa_servicio_airbnb,importe_reservas,ajustes,neto_plataforma,limpieza_cobrada,base_comision,comision_gestor,iva_comision,limpieza_retenida_gestor,gastos_propietario,neto_a_pagar
+PR01,María López Ruiz,2026-10,10,7913.9,287.27,7626.63,-45.0,7581.63,560.0,7021.63,1404.33,294.91,560.0,145.0,5177.39
+PR02,James Whitaker,2026-10,5,4871.2,176.82,4694.38,0.0,4694.38,220.0,4694.38,844.99,177.45,0.0,230.0,3441.94
+PR03,Carmen Ortega Vidal,2026-10,15,9018.83,327.38,8691.45,120.0,8811.45,780.0,8031.45,1606.29,337.32,780.0,0.0,6087.84
+PR04,Antonio Ríos Campos,2026-10,14,5891.82,213.89,5677.93,0.0,5677.93,670.0,5007.93,751.19,157.75,670.0,0.0,4098.99
+PR05,Lucía Fernández Gil,2026-10,16,8660.06,314.36,8345.7,0.0,8345.7,855.0,8345.7,1836.05,385.57,0.0,560.0,5564.08
+PR06,Inversiones Demo Mar SL,2026-10,13,6442.41,233.87,6208.54,0.0,6208.54,690.0,5518.54,938.15,197.01,690.0,0.0,4383.38

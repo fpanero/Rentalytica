@@ -1,0 +1,20 @@
+# Entorno
+.venv/
+__pycache__/
+.env
+
+# Credenciales: NUNCA se suben a GitHub
+*.json
+!dbt/**/*.json
+
+# Datos de clientes y resultados: nunca en el repositorio
+datos/
+salidas/
+*.duckdb
+*.csv
+
+# dbt
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/

@@ -1,0 +1,71 @@
+Date,Arriving by date,Type,Confirmation Code,Booking date,Start date,End date,Nights,Guest,Listing,Details,Reference code,Currency,Amount,Paid out,Service fee,Fast pay fee,Cleaning fee,Gross earnings,Occupancy taxes,Earnings year
+10/01/2026,10/03/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,1595.53,,,,,,
+10/01/2026,,Reservation,HM7R6DXMKH,09/12/2026,09/30/2026,10/02/2026,2,Pierre Smith,Golden Mile beachfront apartment,,,EUR,428.23,,78.55,0.00,70.00,506.78,0.00,2026
+10/01/2026,,Reservation,HMZUS4IWRM,07/21/2026,09/30/2026,10/03/2026,3,Emma Torres,Puerto Banús penthouse with rooftop pool,,,EUR,946.52,,173.62,0.00,90.00,1120.14,0.00,2026
+10/01/2026,,Reservation,HMUTT2SQBB,07/18/2026,09/30/2026,10/02/2026,2,Oscar Silva,San Pedro boulevard studio,,,EUR,220.78,,40.50,0.00,45.00,261.28,0.00,2026
+10/02/2026,10/04/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,486.08,,,,,,
+10/02/2026,,Reservation,HM2IR6CN89,08/12/2026,10/01/2026,10/05/2026,4,Chloé Bauer,Old Town Marbella charming flat,,,EUR,486.08,,89.16,0.00,50.00,575.24,0.00,2026
+10/03/2026,10/05/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,491.38,,,,,,
+10/03/2026,,Reservation,HM20QRXVZX,08/02/2026,10/02/2026,10/08/2026,6,Sofía Moreno,San Pedro boulevard studio,,,EUR,491.38,,90.14,0.00,45.00,581.52,0.00,2026
+10/04/2026,10/06/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,2525.03,,,,,,
+10/04/2026,,Reservation,HMSPNNOYZU,08/24/2026,10/03/2026,10/13/2026,10,Noah Moreno,Puerto Banús penthouse with rooftop pool,,,EUR,2525.03,,463.17,0.00,90.00,2988.20,0.00,2026
+10/06/2026,10/08/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,586.74,,,,,,
+10/06/2026,,Reservation,HMYIDJDVLQ,08/21/2026,10/05/2026,10/07/2026,2,Marta Smith,Family home near Aloha golf,,,EUR,345.54,,63.38,0.00,70.00,408.92,0.00,2026
+10/06/2026,,Reservation,HMYPOHRAQD,08/27/2026,10/05/2026,10/07/2026,2,Anna Moreno,Old Town Marbella charming flat,,,EUR,241.20,,44.24,0.00,50.00,285.44,0.00,2026
+10/07/2026,10/09/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,452.12,,,,,,
+10/07/2026,,Reservation,HM8MP2LO5X,09/24/2026,10/06/2026,10/09/2026,3,Sofía Schmidt,Nueva Andalucía golf view,,,EUR,452.12,,82.93,0.00,60.00,535.05,0.00,2026
+10/08/2026,10/10/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,1598.60,,,,,,
+10/08/2026,,Reservation,HM2O7NID7H,07/24/2026,10/07/2026,10/13/2026,6,Giulia Andersson,Elviria beach house,,,EUR,1116.08,,204.72,0.00,80.00,1320.80,0.00,2026
+10/08/2026,,Reservation,HMIWPFBBGA,08/20/2026,10/07/2026,10/10/2026,3,Hugo García,Family home near Aloha golf,,,EUR,482.52,,88.51,0.00,70.00,571.03,0.00,2026
+10/09/2026,10/11/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,587.09,,,,,,
+10/09/2026,,Reservation,HMI1P7UVV2,07/26/2026,10/08/2026,10/14/2026,6,Inés Johnson,San Pedro 2-bed with terrace,,,EUR,587.09,,107.69,0.00,55.00,694.78,0.00,2026
+10/10/2026,10/12/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,625.82,,,,,,
+10/10/2026,,Reservation,HMOOVOI4FL,09/06/2026,10/09/2026,10/12/2026,3,Chloé Navarro,Golden Mile beachfront apartment,,,EUR,625.82,,114.80,0.00,70.00,740.62,0.00,2026
+10/11/2026,10/13/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,272.79,,,,,,
+10/11/2026,,Reservation,HMEBWGIT0Z,09/11/2026,10/10/2026,10/13/2026,3,Lukas Bianchi,San Pedro boulevard studio,,,EUR,272.79,,50.04,0.00,45.00,322.83,0.00,2026
+10/12/2026,10/14/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,246.84,,,,,,
+10/12/2026,,Reservation,HMER3U7948,08/30/2026,10/11/2026,10/13/2026,2,Inés Schmidt,Old Town Marbella charming flat,,,EUR,246.84,,45.28,0.00,50.00,292.12,0.00,2026
+10/13/2026,10/15/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,1497.04,,,,,,
+10/13/2026,,Reservation,HMQUTE1JKJ,10/09/2026,10/12/2026,10/15/2026,3,Pierre Smith,Golden Mile beachfront apartment,,,EUR,536.85,,98.47,0.00,70.00,635.32,0.00,2026
+10/13/2026,,Reservation,HMCMIL22TJ,09/29/2026,10/12/2026,10/19/2026,7,Oscar Martin,Nueva Andalucía golf view,,,EUR,960.19,,176.13,0.00,60.00,1136.32,0.00,2026
+10/14/2026,10/16/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,838.64,,,,,,
+10/14/2026,,Reservation,HMIB6RJ3O8,08/08/2026,10/13/2026,10/16/2026,3,Giulia Bauer,Old Town Marbella charming flat,,,EUR,331.70,,60.84,0.00,50.00,392.54,0.00,2026
+10/14/2026,,Reservation,HM0TE8Z1CW,09/03/2026,10/13/2026,10/14/2026,1,Lukas Bianchi,Puerto Banús penthouse with rooftop pool,,,EUR,310.00,,56.86,0.00,90.00,366.86,0.00,2026
+10/14/2026,,Reservation,HM2VIBJG1R,08/24/2026,10/13/2026,10/15/2026,2,Tom Dubois,San Pedro boulevard studio,,,EUR,196.94,,36.12,0.00,45.00,233.06,0.00,2026
+10/15/2026,10/17/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,2162.72,,,,,,
+10/15/2026,,Reservation,HMAT5CXKAX,09/07/2026,10/14/2026,10/21/2026,7,Sara Rossi,Puerto Banús penthouse with rooftop pool,,,EUR,1638.14,,300.49,0.00,90.00,1938.63,0.00,2026
+10/15/2026,,Reservation,HMZWQTGYQM,09/25/2026,10/14/2026,10/19/2026,5,Giulia Jensen,San Pedro 2-bed with terrace,,,EUR,524.58,,96.22,0.00,55.00,620.80,0.00,2026
+10/16/2026,10/18/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,599.15,,,,,,
+10/16/2026,,Reservation,HM4TTIEAAD,10/05/2026,10/15/2026,10/16/2026,1,Mateo Kowalski,Golden Mile beachfront apartment,,,EUR,233.74,,42.87,0.00,70.00,276.61,0.00,2026
+10/16/2026,,Reservation,HM1Q9XPK4P,08/25/2026,10/15/2026,10/19/2026,4,Noah Schmidt,San Pedro boulevard studio,,,EUR,365.41,,67.03,0.00,45.00,432.44,0.00,2026
+10/17/2026,10/19/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,1705.27,,,,,,
+10/17/2026,,Reservation,HMHH2G7SWB,08/30/2026,10/16/2026,10/22/2026,6,Lars O'Brien,Golden Mile beachfront apartment,,,EUR,1081.01,,198.29,0.00,70.00,1279.30,0.00,2026
+10/17/2026,,Reservation,HMCB4S6Z9R,10/03/2026,10/16/2026,10/22/2026,6,Elena Müller,Old Town Marbella charming flat,,,EUR,684.26,,125.52,0.00,50.00,809.78,0.00,2026
+10/17/2026,,Resolution Adjustment,HMSPNNOYZU,,,,,Noah Moreno,Puerto Banús penthouse with rooftop pool,Guest refund: pool heater not working,,EUR,-60.00,,,,,,,2026
+10/18/2026,10/20/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,859.53,,,,,,
+10/18/2026,,Reservation,HMMOD4ZBN2,10/07/2026,10/17/2026,10/21/2026,4,Inés Johnson,Elviria beach house,,,EUR,859.53,,157.67,0.00,80.00,1017.20,0.00,2026
+10/19/2026,10/21/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,829.79,,,,,,
+10/19/2026,,Reservation,HME8UP89SI,08/08/2026,10/18/2026,10/23/2026,5,Giulia Bauer,Family home near Aloha golf,,,EUR,829.79,,152.21,0.00,70.00,982.00,0.00,2026
+10/20/2026,10/22/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,363.81,,,,,,
+10/20/2026,,Reservation,HM6JRXNJLA,09/08/2026,10/19/2026,10/20/2026,1,Emma Smith,Nueva Andalucía golf view,,,EUR,169.19,,31.03,0.00,60.00,200.22,0.00,2026
+10/20/2026,,Reservation,HMM88G7497,09/15/2026,10/19/2026,10/21/2026,2,Laura Bauer,San Pedro boulevard studio,,,EUR,194.62,,35.70,0.00,45.00,230.32,0.00,2026
+10/22/2026,10/24/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,2785.48,,,,,,
+10/22/2026,,Reservation,HMT2ABVQAD,10/18/2026,10/21/2026,10/28/2026,7,Inés Silva,Nueva Andalucía golf view,,,EUR,998.93,,183.24,0.00,60.00,1182.17,0.00,2026
+10/22/2026,,Reservation,HM3LDAPG76,10/03/2026,10/21/2026,10/25/2026,4,Pierre Torres,Puerto Banús penthouse with rooftop pool,,,EUR,1041.28,,191.00,0.00,90.00,1232.28,0.00,2026
+10/22/2026,,Reservation,HMA3AVIWX1,08/16/2026,10/21/2026,10/28/2026,7,Mateo Lefèvre,San Pedro 2-bed with terrace,,,EUR,745.27,,136.71,0.00,55.00,881.98,0.00,2026
+10/23/2026,10/25/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,745.19,,,,,,
+10/23/2026,,Reservation,HM9DQDXANC,09/01/2026,10/22/2026,10/26/2026,4,Hugo Novak,Golden Mile beachfront apartment,,,EUR,745.19,,136.69,0.00,70.00,881.88,0.00,2026
+10/24/2026,10/26/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,1111.19,,,,,,
+10/24/2026,,Reservation,HMLER8NBHW,09/27/2026,10/23/2026,10/28/2026,5,Tom Smith,Family home near Aloha golf,,,EUR,844.66,,154.94,0.00,70.00,999.60,0.00,2026
+10/24/2026,,Reservation,HMSFGHGTMF,10/02/2026,10/23/2026,10/26/2026,3,Laura Silva,San Pedro boulevard studio,,,EUR,266.53,,48.89,0.00,45.00,315.42,0.00,2026
+10/27/2026,10/29/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,1396.74,,,,,,
+10/27/2026,,Reservation,HMHHAHKDX8,09/29/2026,10/26/2026,10/28/2026,2,Elena Müller,Golden Mile beachfront apartment,,,EUR,410.25,,75.25,0.00,70.00,485.50,0.00,2026
+10/27/2026,,Reservation,HM2NKK8NYT,09/23/2026,10/26/2026,11/02/2026,7,Emma Bianchi,Old Town Marbella charming flat,,,EUR,720.52,,132.17,0.00,50.00,852.69,0.00,2026
+10/27/2026,,Reservation,HMYS8C21KP,09/27/2026,10/26/2026,10/29/2026,3,Marco Bauer,San Pedro boulevard studio,,,EUR,265.97,,48.79,0.00,45.00,314.76,0.00,2026
+10/29/2026,10/31/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,2518.02,,,,,,
+10/29/2026,,Reservation,HM8CN4QJF2,09/12/2026,10/28/2026,10/31/2026,3,Javier Bauer,Elviria beach house,,,EUR,604.94,,110.97,0.00,80.00,715.91,0.00,2026
+10/29/2026,,Reservation,HMZQ0TPBPU,08/22/2026,10/28/2026,11/01/2026,4,Inés Torres,Golden Mile beachfront apartment,,,EUR,715.38,,131.22,0.00,70.00,846.60,0.00,2026
+10/29/2026,,Reservation,HMQ9O0CEH0,08/21/2026,10/28/2026,11/02/2026,5,Anna Johnson,Nueva Andalucía golf view,,,EUR,674.48,,123.72,0.00,60.00,798.20,0.00,2026
+10/29/2026,,Reservation,HMMTV613OW,08/19/2026,10/28/2026,11/02/2026,5,Elena Martin,San Pedro 2-bed with terrace,,,EUR,523.22,,95.98,0.00,55.00,619.20,0.00,2026
+10/30/2026,11/01/2026,Payout,,,,,,,,Transfer to ES** **** **** 7310,,EUR,,339.69,,,,,,
+10/30/2026,,Reservation,HMTFD8O1I1,09/24/2026,10/29/2026,11/02/2026,4,Marta Lefèvre,San Pedro boulevard studio,,,EUR,339.69,,62.31,0.00,45.00,402.00,0.00,2026

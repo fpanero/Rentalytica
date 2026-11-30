@@ -1,0 +1,59 @@
+<section class="band" aria-labelledby="h-pil">
+  {{ROOF}}
+  <div class="wrap pilot-grid" style="padding-block:72px 88px">
+    <div style="display:grid;gap:22px;align-content:start">
+      <span class="crumb">Programa piloto</span>
+      <h1 id="h-pil" style="font-size:clamp(38px,5vw,60px)">Buscamos 5 gestores para probarlo gratis.</h1>
+      <div class="seats-big" aria-label="5 plazas en el piloto">{{SEATS}}</div>
+      <ul class="terms">
+        <li>{{CHECK_MINT}}<span><b>2 meses gratis,</b> sin permanencia y sin tarjeta.</span></li>
+        <li>{{CHECK_MINT}}<span><b>Co-anfitriones y gestoras con 3 pisos o más,</b> con preferencia en Málaga y la Costa del Sol.</span></li>
+        <li>{{CHECK_MINT}}<span><b>Configuración incluida:</b> montamos tus pisos, propietarios y comisiones contigo.</span></li>
+        <li>{{CHECK_MINT}}<span><b>A cambio, tu opinión sincera:</b> qué te sirve, qué sobra y qué echas en falta.</span></li>
+      </ul>
+      <p style="font-size:15px">¿Prefieres hablar antes? Escríbenos a <b style="color:#fff;user-select:all">contacto.rentalytica@gmail.com</b>, por <a href="https://www.instagram.com/rentalytica/" target="_blank" rel="noopener" style="color:#fff">Instagram</a> o <a href="https://www.linkedin.com/company/rentalytica" target="_blank" rel="noopener" style="color:#fff">LinkedIn</a>.</p>
+    </div>
+
+    <form class="apply" id="apply" name="piloto" method="POST" data-netlify="true" netlify-honeypot="web">
+      <h3>Pide tu plaza</h3>
+      <input type="hidden" name="form-name" value="piloto">
+      <p hidden><label>No rellenar <input name="web"></label></p>
+      <div class="field"><label for="a-name">Nombre</label><div class="inp"><input id="a-name" name="nombre" autocomplete="name" required></div></div>
+      <div class="field"><label for="a-mail">Correo</label><div class="inp"><input id="a-mail" name="correo" type="email" autocomplete="email" required></div></div>
+      <div class="two">
+        <div class="field"><label for="a-n">Pisos que gestionas</label><select id="a-n" name="pisos" required><option value="">Elige</option><option>3 a 9</option><option>10 a 20</option><option>21 a 40</option><option>Más de 40</option></select></div>
+        <div class="field"><label for="a-city">Ciudad</label><div class="inp"><input id="a-city" name="ciudad" autocomplete="address-level2" placeholder="Málaga"></div></div>
+      </div>
+      <div class="field"><label for="a-tool">¿Qué usas para gestionar?</label><select id="a-tool" name="herramienta"><option value="">Elige</option><option>Solo Airbnb / Booking</option><option>Smoobu</option><option>Otro programa de gestión</option><option>Excel o Google Sheets</option></select></div>
+      <div class="field"><label for="a-msg">¿Qué te cuesta más a final de mes? <small>(opcional)</small></label><textarea id="a-msg" name="mensaje"></textarea></div>
+      <label class="chk consent"><input type="checkbox" id="a-ok" name="acepto" required><span>He leído la <a href="privacidad.html" target="_blank">política de privacidad</a> y acepto que usen mis datos para responderme sobre el piloto.</span></label>
+      <button class="btn" type="submit">Pedir plaza en el piloto</button>
+      <p class="privacy">Solo usaremos tus datos para responderte sobre el piloto. Puedes pedir que los borremos cuando quieras.</p>
+      <div class="ok-msg" id="apply-ok" hidden></div>
+    </form>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-rm">
+  <div class="wrap">
+    <div class="rm-intro">
+      <div class="head" style="margin:0"><h2 id="h-rm">Cómo serán tus 2 meses.</h2><p class="lead">Tú sigues con tus pisos como siempre. Nosotros montamos todo alrededor de tus datos.</p></div>
+      <div class="gantt" role="img" aria-label="Calendario del piloto: llamada la semana 1, configuración las semanas 1 y 2, primeros informes en la semana 4, ajustes de la semana 5 a la 7 y segundos informes con decisión en la semana 8">
+        <div class="g-head"><b>Tu piloto</b><span>8 semanas · gratis</span></div>
+        <div class="g-weeks"><span></span><i>S1</i><i>S2</i><i>S3</i><i>S4</i><i>S5</i><i>S6</i><i>S7</i><i>S8</i></div>
+        <div class="g-row"><span>Llamada</span><div class="g-track"><b style="--s:0;--e:1"></b></div></div>
+        <div class="g-row"><span>Configuración</span><div class="g-track"><b style="--s:0;--e:2"></b></div></div>
+        <div class="g-row"><span>Informes mes 1</span><div class="g-track"><b class="pdf" style="--s:3;--e:4">PDF</b></div></div>
+        <div class="g-row"><span>Ajustes contigo</span><div class="g-track"><b class="soft" style="--s:4;--e:7"></b></div></div>
+        <div class="g-row"><span>Informes mes 2</span><div class="g-track"><b class="pdf" style="--s:7;--e:8">PDF</b></div></div>
+        <div class="g-foot"><span class="g-dot"></span>Decides si sigues, sin compromiso</div>
+      </div>
+    </div>
+    <div class="roadmap">
+      <div class="rm"><div class="dot"></div><b>Llamada de 30 minutos</b><span>Semana 1</span><p>Conocemos tus pisos, tus propietarios y cómo liquidas hoy.</p></div>
+      <div class="rm"><div class="dot"></div><b>Configuración</b><span>Semana 1–2</span><p>Montamos tus pisos y condiciones. Tú solo nos pasas un CSV.</p></div>
+      <div class="rm"><div class="dot"></div><b>Primeros informes</b><span>Mes 1</span><p>Recibes los PDF de todos tus propietarios y tu panel.</p></div>
+      <div class="rm"><div class="dot"></div><b>Ajustes y decisión</b><span>Mes 2</span><p>Mejoramos lo que nos digas. Decides si sigues, sin compromiso.</p></div>
+    </div>
+  </div>
+</section>

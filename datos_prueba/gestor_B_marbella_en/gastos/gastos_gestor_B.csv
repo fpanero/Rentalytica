@@ -1,0 +1,3 @@
+gasto_id,fecha,piso_id,concepto,importe,a_cargo_de,notas
+G0001,2026-10-15,M08,Mantenimiento piscina,160.00,propietario,
+G0002,2026-09-03,M01,Sustitución de sofá cama,420.00,propietario,Aprobado por el propietario por email
